@@ -1,6 +1,5 @@
 新建docker-compose.yml文件写入
-
-`
+```
 version: '2'
 services:
   v2ray:
@@ -52,6 +51,6 @@ services:
       - ./.caddy:/root/.caddy
       - ./Caddyfile:/etc/Caddyfile
       - /etc/localtime:/etc/localtime:ro
-`
-
-参数自行调整 在docker-compose.yml文件目录下执行doccker-compose up -d
+```
+参数自行调整
+在docker-compose.yml文件目录下执行doccker-compose up -d

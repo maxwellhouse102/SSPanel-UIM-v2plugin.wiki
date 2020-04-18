@@ -1,6 +1,7 @@
 新建docker-compose.yml文件写入
 
-`version: '2'
+`
+version: '2'
 services:
   v2ray:
     image: hulisang/v2ray_v3:go_pay
@@ -50,6 +51,7 @@ services:
     volumes:
       - ./.caddy:/root/.caddy
       - ./Caddyfile:/etc/Caddyfile
-      - /etc/localtime:/etc/localtime:ro`
+      - /etc/localtime:/etc/localtime:ro
+`
 
 参数自行调整 在docker-compose.yml文件目录下执行doccker-compose up -d
